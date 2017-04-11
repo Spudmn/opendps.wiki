@@ -12,7 +12,8 @@ The data is read one byte at a time from the EEPROM on power up.
 
 The first 42 bytes of the EEPROM are 
 
-0x00 	:	0x10 
+0x00 	:	0x10
+   
 0x01 	:	0x2c 
 0x02 	:	0x07 
 0x03 	:	0xe0 
